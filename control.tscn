@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://dew1akwan1qv7"]
+
+[ext_resource type="Script" uid="uid://c27lrh5xa4f3s" path="res://control.gd" id="1_62e2m"]
+[ext_resource type="Texture2D" uid="uid://dxe1tdl81yd1t" path="res://menubackround.png" id="2_qtu10"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_cd61b"]
+
+[node name="Control" type="Control" unique_id=127894145]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_62e2m")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=282960017]
+anchor_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1188186663]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 360.0
+texture = ExtResource("2_qtu10")
+
+[node name="Levels" type="Button" parent="." unique_id=972179374]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 96.0
+offset_right = 288.0
+offset_bottom = 136.0
+text = "Play"
+icon = SubResource("ViewportTexture_cd61b")
+
+[node name="Quit" type="Button" parent="." unique_id=691092759]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 152.0
+offset_right = 416.0
+offset_bottom = 192.0
+text = "Quit? :("
+
+[node name="Credits" type="Button" parent="." unique_id=1476314674]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 152.0
+offset_right = 288.0
+offset_bottom = 192.0
+text = "Message
+
+"
+
+[node name="Settings" type="Button" parent="." unique_id=1723522302]
+layout_mode = 0
+offset_left = 320.0
+offset_top = 96.0
+offset_right = 416.0
+offset_bottom = 135.0
+text = "Settings"
+
+[connection signal="pressed" from="Levels" to="." method="_on_levels_pressed"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="Credits" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="Settings" to="." method="_on_settings_pressed"]

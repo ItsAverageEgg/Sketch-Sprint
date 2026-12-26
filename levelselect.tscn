@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cii8plo2hdecx"]
+
+[ext_resource type="Script" uid="uid://b8nnxy31r05b2" path="res://levels.gd" id="1_8h15g"]
+[ext_resource type="Texture2D" uid="uid://dxe1tdl81yd1t" path="res://menubackround.png" id="2_eo15b"]
+
+[node name="Control" type="Control" unique_id=466403550]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8h15g")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=346636953]
+anchor_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1427611898]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("2_eo15b")
+
+[node name="Button" type="Button" parent="." unique_id=61156020]
+layout_mode = 0
+offset_left = 248.0
+offset_top = 96.0
+offset_right = 404.0
+offset_bottom = 127.0
+text = "Level 1 - Really Bad"
+
+[node name="Button2" type="Button" parent="." unique_id=1973284252]
+layout_mode = 0
+offset_left = 232.0
+offset_top = 152.0
+offset_right = 417.0
+offset_bottom = 183.0
+text = "Level 2 - Coming Never"
+
+[node name="Button3" type="Button" parent="." unique_id=1606910125]
+layout_mode = 0
+offset_left = 232.0
+offset_top = 208.0
+offset_right = 417.0
+offset_bottom = 239.0
+text = "Level 3 - Coming Never"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Button3" to="." method="_on_button_3_pressed"]

@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cxama1b7xdeyy"]
+
+[ext_resource type="Texture2D" uid="uid://dxe1tdl81yd1t" path="res://menubackround.png" id="1_nm7lk"]
+
+[node name="Control" type="Control" unique_id=1960119591]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=509524827]
+anchor_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1967837131]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_nm7lk")
+
+[node name="ItemList" type="ItemList" parent="." unique_id=1823151011]
+layout_mode = 0
+offset_left = 192.0
+offset_top = 80.0
+offset_right = 448.0
+offset_bottom = 280.0
